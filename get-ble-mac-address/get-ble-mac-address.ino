@@ -9,6 +9,7 @@ void setup() {
   char str[100];
   sprintf(str, "ESP32's Bluetooth MAC address is - %02x:%02x:%02x:%02x:%02x:%02x", address[0], address[1], address[2], address[3], address[4], address[5]);
   Serial.println(str);
+  
 }
 
 void loop() {
